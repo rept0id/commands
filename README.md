@@ -144,7 +144,8 @@
 
 ## DevOps Stuff
 
-| `Command | Enviroments | Description | Favorite | 
+| `Command | Enviroments | Tags | Description | Favorite | 
 |--- |--- |--- |--- |
-| `cloud-init clean --logs --machine-id` | Linux | It resets cloud-init so the machine acts like a brand-new instance on its next boot | * |
+| `cloud-init clean --logs --machine-id` | Linux | Proxmox | It resets cloud-init so the machine acts like a brand-new instance on its next boot | * |
+| `systemctl enable --now qemu-guest-agent` | Linux | Proxmox | Enables quemu guest agent (needs install) (systemd) | * |
 

@@ -142,3 +142,9 @@
 | `.schema {{TABLE}}` | SQLite3 | Show schema for table | |
 | `sqlite3_analyzer {{DB PATH}}` | Linux | SQLite analysis | * |
 
+## DevOps Stuff
+
+| `Command | Enviroments | Description | Favorite | 
+|--- |--- |--- |--- |
+| `cloud-init clean --logs --machine-id` | Linux | It resets cloud-init so the machine acts like a brand-new instance on its next boot | * |
+
